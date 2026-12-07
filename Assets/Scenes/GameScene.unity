@@ -56359,12 +56359,20 @@ MonoBehaviour:
   backButton: {fileID: 892100000000000108}
   scroll: {fileID: 892100000000000042}
   body: {fileID: 892100000000000063}
-  titlesText: 'Game by Turbo Laser
-
-    ART - Anya Babushkina
-
-    Music - Mikhail
-    Puchkov'
+  titlesText: "Game by Turbo Laser\r\nART - Anya Babushkina\r\nMusic - Mikhail Puchkov\r\n\nlwdickens
+    - outdoor winter ambience birds light wind trees.wav (CC0)\n\nchris5s - Winter
+    Evening Wind (02.01.21).wav (CC Attribution 4.0)\n\r\nser\xF8ut\u014Dnin--depriv\u0259d
+    - An automatic rifle being shot once // punchy sounding (CC0)\r\n\r\nmorganpurkis
+    - Snow Step 1.wav (CC0)\r\n\r\nAmekiano - Respiraci\xF3n agitada (heavy breathing).wav
+    (CC0)\r\n\r\nSebasteks - Man in excruciating pain (CC0)\r\n\r\nGrubzyy - S_Tear_Box_Open.wav
+    (CC0)\r\n\r\naunrea - Dialing 911 (CC0)\n\nbrunoboselli - Distant Ambulance Siren
+    (CC0)\n\nHenKonen - Man hngggh.wav (CC0)\n\nnomiqbomi - Tuba Stab 1 (CC0)\n\nMatthiasW1
+    - Bullet whizzle/crack (Pixabay Content License)\n\nu_68csiaifb5 - bulletimpact4
+    (Pixabay Content License)\n\ndragon-studio - Male groan of pain vocal sound effect
+    (Pixabay Content License)\n\nUniversfield - Man Horror Screams (Pixabay Content
+    License)\r \nKay Lousberg - https://kaylousberg.itch.io/holiday-bits (CC0)\n\nElegant
+    Crow - https://elegantcrow.itch.io/rigged-gingerbread-man\r\n\nhttps://styloo.itch.io/guns-asset-pack
+    (CC0) "
 --- !u!1 &892100000000000000
 GameObject:
   m_ObjectHideFlags: 0
@@ -57081,11 +57089,20 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: 'Game by Turbo Laser
-
-    ART - Anya Babushkina
-
-    Music - Mikhail Puchkov'
+  m_text: "Game by Turbo Laser\r\nART - Anya Babushkina\r\nMusic - Mikhail Puchkov\r\n\nlwdickens
+    - outdoor winter ambience birds light wind trees.wav (CC0)\n\nchris5s - Winter
+    Evening Wind (02.01.21).wav (CC Attribution 4.0)\n\r\nser\xF8ut\u014Dnin--depriv\u0259d
+    - An automatic rifle being shot once // punchy sounding (CC0)\r\n\r\nmorganpurkis
+    - Snow Step 1.wav (CC0)\r\n\r\nAmekiano - Respiraci\xF3n agitada (heavy breathing).wav
+    (CC0)\r\n\r\nSebasteks - Man in excruciating pain (CC0)\r\n\r\nGrubzyy - S_Tear_Box_Open.wav
+    (CC0)\r\n\r\naunrea - Dialing 911 (CC0)\n\nbrunoboselli - Distant Ambulance Siren
+    (CC0)\n\nHenKonen - Man hngggh.wav (CC0)\n\nnomiqbomi - Tuba Stab 1 (CC0)\n\nMatthiasW1
+    - Bullet whizzle/crack (Pixabay Content License)\n\nu_68csiaifb5 - bulletimpact4
+    (Pixabay Content License)\n\ndragon-studio - Male groan of pain vocal sound effect
+    (Pixabay Content License)\n\nUniversfield - Man Horror Screams (Pixabay Content
+    License)\r \nKay Lousberg - https://kaylousberg.itch.io/holiday-bits (CC0)\n\nElegant
+    Crow - https://elegantcrow.itch.io/rigged-gingerbread-man\r\n\nhttps://styloo.itch.io/guns-asset-pack
+    (CC0) "
   m_isRightToLeft: 0
   m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
